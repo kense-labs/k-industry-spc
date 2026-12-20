@@ -1,7 +1,7 @@
 namespace industry_spc;
 
 import std;
-import .internal.core;
+import .internal.industry_spc_core;
 
 struct SpcLimits {
     ok:         bool = false,
@@ -20,7 +20,7 @@ fn control_limits(mean: i64, sigma: i64, sample: i64) -> SpcLimits {
     if sigma <= 0 {
         return SpcLimits { ok: false, rc: 1, .. };
     }
-    let band = core::three_sigma(sigma);
+    let band = industry_spc_core::three_sigma(sigma);
     let ucl = mean + band;
     let lcl = mean - band;
     let in_ctrl = sample >= lcl && sample <= ucl;
