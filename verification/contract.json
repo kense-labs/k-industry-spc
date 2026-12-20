@@ -1,0 +1,8 @@
+{
+  "scope": "统计过程控制 (SPC) 3-sigma 控制限计算 (UCL/LCL = mean ± 3*sigma) 与失控判定，拒绝负标准差或超限失控样本。",
+  "domain": "不同 sigma 与实测均值组合共 16 组 SPC 控制图验证。",
+  "mutant": [
+    "    let in_ctrl = sample >= lcl && sample <= ucl;",
+    "    let in_ctrl = sample >= lcl;"
+  ]
+}
