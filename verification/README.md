@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `32104a5d0d489943d9e9cf17904d0bcb8d11e5b8`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `0b788ee671fd909d1a94c81fc1b386aea7a39ef9`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为统计过程控制 (SPC) 3-sigma 控制限计算 (UCL/LCL = mean ± 3*sigma) 与失控判定，拒绝负标准差或超限失控样本。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 8 个，为假的有 8 个。
 - 输入边界为不同 sigma 与实测均值组合共 16 组 SPC 控制图验证。
