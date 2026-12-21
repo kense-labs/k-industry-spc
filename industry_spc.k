@@ -11,12 +11,12 @@ struct SpcLimits {
     in_control: bool = false,
 }
 
-fn spc_diagnostic(rc: i64) -> const u8[:] {
+inline fn spc_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "non_positive_process_sigma";
 }
 
-fn control_limits(mean: i64, sigma: i64, sample: i64) -> SpcLimits {
+inline fn control_limits(mean: i64, sigma: i64, sample: i64) -> SpcLimits {
     if sigma <= 0 {
         return SpcLimits { ok: false, rc: 1, .. };
     }
